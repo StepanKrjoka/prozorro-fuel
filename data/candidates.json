@@ -54339,5 +54339,881 @@
   "kind": null,
   "dateModified": null,
   "id": "e594a8bac7804f69b0292ad0d36bd04f"
+ },
+ "UA-2026-11-23-017385-a": {
+  "tenderID": "UA-2026-11-23-017385-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ВІЙСЬКОВА ЧАСТИНА 3102 НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ad2e909e5e904613879ef43df2838b54"
+ },
+ "UA-2026-11-23-017207-a": {
+  "tenderID": "UA-2026-11-23-017207-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина 1551",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "9590d15b5a294bcb9db95cf543e1fb45"
+ },
+ "UA-2026-11-23-016027-a": {
+  "tenderID": "UA-2026-11-23-016027-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Кіровоградській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "98dc664baa654f8e89461f7db7d21453"
+ },
+ "UA-2026-11-23-013405-a": {
+  "tenderID": "UA-2026-11-23-013405-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Міжрегіональний центр гуманітарного розмінування та швидкого реагування Державної служби України з надзвичайних ситуацій",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "779dbb713af44747805bf7b16cab652a"
+ },
+ "UA-2026-11-23-013293-a": {
+  "tenderID": "UA-2026-11-23-013293-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "УПРАВЛІННЯ СЛУЖБИ БЕЗПЕКИ УКРАЇНИ У ХМЕЛЬНИЦЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "e5529e16a9d3471d93776700e7ec8ae1"
+ },
+ "UA-2026-11-23-012625-a": {
+  "tenderID": "UA-2026-11-23-012625-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина Т0170",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "5a35fa3f92074024839e087ed9aab529"
+ },
+ "UA-2026-11-23-012452-a": {
+  "tenderID": "UA-2026-11-23-012452-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина Т0170",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "3ad65126aa604b6fb1c30643fb5f43fe"
+ },
+ "UA-2026-11-23-011129-a": {
+  "tenderID": "UA-2026-11-23-011129-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Державної служби України з надзвичайних ситуацій у м. Києві",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "66d5c86ba1f5400881313ebcbd83c3ea"
+ },
+ "UA-2026-11-23-010159-a": {
+  "tenderID": "UA-2026-11-23-010159-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина 1470Р",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ed81b4ca8278405a835cd9c68d182929"
+ },
+ "UA-2026-11-23-008676-a": {
+  "tenderID": "UA-2026-11-23-008676-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "6cc11f5a115e4a44ba45c1b4ac02917e"
+ },
+ "UA-2026-11-23-008133-a": {
+  "tenderID": "UA-2026-11-23-008133-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "fee63f8f805440d7b624a76052500838"
+ },
+ "UA-2026-11-23-003907-a": {
+  "tenderID": "UA-2026-11-23-003907-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "1 державний пожежно-рятувальний загін Головного управління Державної служби України з надзвичайних ситуацій у Сумській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "1068a4aa4e6d4a25bd001a0b2a873071"
+ },
+ "UA-2026-11-23-003271-a": {
+  "tenderID": "UA-2026-11-23-003271-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Аварійно-рятувальний загін спеціального призначення Головного управління Державної служби України з надзвичайних ситуацій у Сумській області\n",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ea36a242510940f4a757aaa9a4010946"
+ },
+ "UA-2026-11-28-001359-a": {
+  "tenderID": "UA-2026-11-28-001359-a",
+  "found_by": [
+   "cpv",
+   "text:пальне",
+   "text:талони на пальне"
+  ],
+  "buyer": "Управління Служби безпеки України в Харківській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "a3dff814614b435792f54af77c97dc5a"
+ },
+ "UA-2026-11-28-001056-a": {
+  "tenderID": "UA-2026-11-28-001056-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ВІЙСЬКОВА ЧАСТИНА 1241 НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "6faaba1a92e54d179d76d3eeb91a3c00"
+ },
+ "UA-2026-11-28-000321-a": {
+  "tenderID": "UA-2026-11-28-000321-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ВІЙСЬКОВА ЧАСТИНА 1491",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2910755f341b4793b0afd7896ee10754"
+ },
+ "UA-2026-11-28-000146-a": {
+  "tenderID": "UA-2026-11-28-000146-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "26efcbf5b24745919dff7fc706c7ab9d"
+ },
+ "UA-2026-11-28-000116-a": {
+  "tenderID": "UA-2026-11-28-000116-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "військова частина Т0120",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "5ac0e770976849de97b88234c7e6ec11"
+ },
+ "UA-2026-11-27-016525-a": {
+  "tenderID": "UA-2026-11-27-016525-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Полтавській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "6d48a967c32042ba8bcc031d08691cff"
+ },
+ "UA-2026-11-27-016430-a": {
+  "tenderID": "UA-2026-11-27-016430-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Служба безпеки України",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "97abf4c33485430ead8cba52ec5b632a"
+ },
+ "UA-2026-11-27-015398-a": {
+  "tenderID": "UA-2026-11-27-015398-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "c2606f8179c544a8a5c6db22a1399196"
+ },
+ "UA-2026-11-27-014403-a": {
+  "tenderID": "UA-2026-11-27-014403-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2a5accde8f384fb49aeb63dad723f932"
+ },
+ "UA-2026-11-27-012946-a": {
+  "tenderID": "UA-2026-11-27-012946-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГУНП в Тернопільській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "a2870a84a06a49a5a35cb0500741cb6f"
+ },
+ "UA-2026-11-27-012222-a": {
+  "tenderID": "UA-2026-11-27-012222-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "4 Державний пожежно - рятувальний загін Головного управління Державної служби України з надзвичайних ситуацій у Львівській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "1bf21af0465b45949d7e9c3d3ba828f1"
+ },
+ "UA-2026-11-27-012054-a": {
+  "tenderID": "UA-2026-11-27-012054-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина 1470Р",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "8b20706e377345ef84ebcbaa3582bb2f"
+ },
+ "UA-2026-11-27-011789-a": {
+  "tenderID": "UA-2026-11-27-011789-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "24ddf94d99ea421eb13307c1d5c9cf07"
+ },
+ "UA-2026-11-27-011327-a": {
+  "tenderID": "UA-2026-11-27-011327-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГУНП в Тернопільській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "84d8b241f9824206b9cfd8baffff2e4a"
+ },
+ "UA-2026-11-27-011122-a": {
+  "tenderID": "UA-2026-11-27-011122-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2f3814f09af541b49b2bd38a95a994b4"
+ },
+ "UA-2026-11-27-010683-a": {
+  "tenderID": "UA-2026-11-27-010683-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "1 державний пожежно-рятувальний загін Головного управління Державної служби України з надзвичайних ситуацій у Сумській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "71ceb4cd861e4f06bc1008a15e35c600"
+ },
+ "UA-2026-11-27-008157-a": {
+  "tenderID": "UA-2026-11-27-008157-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління поліції охорони в Черкаській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "50eaccea084a4c5a93c2d08f79caacc4"
+ },
+ "UA-2026-11-27-004680-a": {
+  "tenderID": "UA-2026-11-27-004680-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "94a44fbd08bf43f2b589b5f78a88ab91"
+ },
+ "UA-2026-11-27-004363-a": {
+  "tenderID": "UA-2026-11-27-004363-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "358deaa0a2204eab9372b8a630648e8c"
+ },
+ "UA-2026-11-27-000644-a": {
+  "tenderID": "UA-2026-11-27-000644-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина А0420",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "6f4071c0ee58496285a3df9b7662c20f"
+ },
+ "UA-2026-11-26-019403-a": {
+  "tenderID": "UA-2026-11-26-019403-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ВІЙСЬКОВА ЧАСТИНА 3005 НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2b3edc7a9f564c0f828b8417a276b9d4"
+ },
+ "UA-2026-11-26-018571-a": {
+  "tenderID": "UA-2026-11-26-018571-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління поліції охорони в Житомирській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "330957679ad8478da2095d06136a279b"
+ },
+ "UA-2026-11-26-018566-a": {
+  "tenderID": "UA-2026-11-26-018566-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління забезпечення Оперативно-рятувальної служби цивільного захисту Державної служби України з надзвичайних ситуацій",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "91a40c4b0d204516b6f4f039b6f5652d"
+ },
+ "UA-2026-11-26-018532-a": {
+  "tenderID": "UA-2026-11-26-018532-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління забезпечення Оперативно-рятувальної служби цивільного захисту Державної служби України з надзвичайних ситуацій",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "391aad8348c241c586c2dceb1b9457f8"
+ },
+ "UA-2026-11-26-018388-a": {
+  "tenderID": "UA-2026-11-26-018388-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління забезпечення Оперативно-рятувальної служби цивільного захисту Державної служби України з надзвичайних ситуацій",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "69b520ac012a450184f30974d5f3f056"
+ },
+ "UA-2026-11-26-018280-a": {
+  "tenderID": "UA-2026-11-26-018280-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління поліції охорони в Одеській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2772b14d867649ef9945c903786ca162"
+ },
+ "UA-2026-11-26-018258-a": {
+  "tenderID": "UA-2026-11-26-018258-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ У ВІННИЦЬКІЙ ОБЛАСТІ ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "062a53e9be4a4863892956a2c8087a11"
+ },
+ "UA-2026-11-26-017540-a": {
+  "tenderID": "UA-2026-11-26-017540-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "9c00ec4d06a14cbc9098bdd3cab868e4"
+ },
+ "UA-2026-11-26-016933-a": {
+  "tenderID": "UA-2026-11-26-016933-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Миколаївській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ca91dc35889f453ead0ab2fbea112ed3"
+ },
+ "UA-2026-11-26-015983-a": {
+  "tenderID": "UA-2026-11-26-015983-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "cb82148709bc44ba8ec0adc215243954"
+ },
+ "UA-2026-11-26-014218-a": {
+  "tenderID": "UA-2026-11-26-014218-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "НАВЧАЛЬНО-СПОРТИВНА БАЗА ЗИМОВИХ ВИДІВ СПОРТУ \"ТИСОВЕЦЬ\" МІНІСТЕРСТВА ОБОРОНИ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "66ff70a8cfe348698df6d9837cb039f1"
+ },
+ "UA-2026-11-26-013536-a": {
+  "tenderID": "UA-2026-11-26-013536-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Аварійно – рятувальний загін спеціального призначення Головного управління Державної служби України з надзвичайних ситуацій у Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "256027102712482eaa0b35f93df8be9e"
+ },
+ "UA-2026-11-26-011884-a": {
+  "tenderID": "UA-2026-11-26-011884-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина 2451Р",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "49f4b941a93d4535917456cba2955354"
+ },
+ "UA-2026-11-26-008361-a": {
+  "tenderID": "UA-2026-11-26-008361-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ В ОДЕСЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "a830e70d6f8348408fe5f61acd52bdab"
+ },
+ "UA-2026-11-26-002456-a": {
+  "tenderID": "UA-2026-11-26-002456-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Військова частина Т0930",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "044d90c9da344ad68b9236cef060db2a"
+ },
+ "UA-2026-11-26-001122-a": {
+  "tenderID": "UA-2026-11-26-001122-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "1dafcb862e084b65a4c546c2e8d21c45"
+ },
+ "UA-2026-11-25-018863-a": {
+  "tenderID": "UA-2026-11-25-018863-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Харківській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "4a72d784d55c4f78a86d2270474ca34c"
+ },
+ "UA-2026-11-25-018357-a": {
+  "tenderID": "UA-2026-11-25-018357-a",
+  "found_by": [
+   "cpv",
+   "text:скретч-картки"
+  ],
+  "buyer": "3 управління (з дислокацією у м. Сіверськодонецьк Луганської області) Головного управління Служби безпеки України в Донецькій та Луганській областях",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ce124370f4f94874b232c06e0108406e"
+ },
+ "UA-2026-11-25-017992-a": {
+  "tenderID": "UA-2026-11-25-017992-a",
+  "found_by": [
+   "cpv",
+   "text:пальне"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "820d4fc121ae43dc9e2f2137dfe3e811"
+ },
+ "UA-2026-11-25-017924-a": {
+  "tenderID": "UA-2026-11-25-017924-a",
+  "found_by": [
+   "cpv",
+   "text:пальне"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "366ac99017404cd2b8229b88a5762061"
+ },
+ "UA-2026-11-25-017810-a": {
+  "tenderID": "UA-2026-11-25-017810-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "УПРАВЛІННЯ СЛУЖБИ БЕЗПЕКИ УКРАЇНИ В ТЕРНОПІЛЬСЬКІЙ ОБЛАСТІ ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "50a0dd7ebe574d0b95ec57331c361d7a"
+ },
+ "UA-2026-11-25-017742-a": {
+  "tenderID": "UA-2026-11-25-017742-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "cd185c577edb4bcd8fa4cd5078e9b9a8"
+ },
+ "UA-2026-11-25-017622-a": {
+  "tenderID": "UA-2026-11-25-017622-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "УПРАВЛІННЯ СЛУЖБИ БЕЗПЕКИ УКРАЇНИ В ТЕРНОПІЛЬСЬКІЙ ОБЛАСТІ ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "be2b5e1ed0e34a77a7ccef860ce34e70"
+ },
+ "UA-2026-11-25-017413-a": {
+  "tenderID": "UA-2026-11-25-017413-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "879fe00628a74cac9996ce9b1474679d"
+ },
+ "UA-2026-11-25-017155-a": {
+  "tenderID": "UA-2026-11-25-017155-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В КИЇВСЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "7d2adf3b14cd4bda8b9fd3379a1928de"
+ },
+ "UA-2026-11-25-016710-a": {
+  "tenderID": "UA-2026-11-25-016710-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "9b952a9cf83547ffa6b9740a4c425eea"
+ },
+ "UA-2026-11-25-016603-a": {
+  "tenderID": "UA-2026-11-25-016603-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції  в Донецькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "650a5fa29e044cc4858ff4220d86ca15"
+ },
+ "UA-2026-11-25-016142-a": {
+  "tenderID": "UA-2026-11-25-016142-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "4 ДЕРЖАВНИЙ ПОЖЕЖНО-РЯТУВАЛЬНИЙ ЗАГІН ГОЛОВНОГО УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ У ЧЕРНІГІВСЬКІЙ ОБЛАСТІ (4 ДПРЗ ГУ ДСНС УКРАЇНИ У ЧЕРНІГІВСЬКІЙ ОБЛАСТІ)",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "47c50eaed3be4c15b5b3c4ee0b8b04ea"
+ },
+ "UA-2026-11-25-012592-a": {
+  "tenderID": "UA-2026-11-25-012592-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "3 ДЕРЖАВНИЙ ПОЖЕЖНО-РЯТУВАЛЬНИЙ ЗАГІН ГОЛОВНОГО УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ У ДНІПРОПЕТРОВСЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "4168701699234bdfb071e3f80e01d7d3"
+ },
+ "UA-2026-11-25-008725-a": {
+  "tenderID": "UA-2026-11-25-008725-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Чернівецькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "bf2e24859d714fba9e3f7e8abe9eb2af"
+ },
+ "UA-2026-11-25-006738-a": {
+  "tenderID": "UA-2026-11-25-006738-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "b2c46afdac1f4890be85e6d58f070e80"
+ },
+ "UA-2026-11-25-001325-a": {
+  "tenderID": "UA-2026-11-25-001325-a",
+  "found_by": [
+   "cpv",
+   "text:пальне",
+   "text:талони на пальне"
+  ],
+  "buyer": "Військова частина А1964",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "cbfd552ac7c44af3b9e0add2f644a81b"
+ },
+ "UA-2026-11-25-000604-a": {
+  "tenderID": "UA-2026-11-25-000604-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Полтавській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "1e9b2c5154e34755a46d3d147a045382"
+ },
+ "UA-2026-11-24-018767-a": {
+  "tenderID": "UA-2026-11-24-018767-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ВІЙСЬКОВА ЧАСТИНА 3017 НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "6ad33805adff4b19b017401eca9cc4b3"
+ },
+ "UA-2026-11-24-018106-a": {
+  "tenderID": "UA-2026-11-24-018106-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В КИЇВСЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "90395d068059472cba498378895305f2"
+ },
+ "UA-2026-11-24-017200-a": {
+  "tenderID": "UA-2026-11-24-017200-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Управління Служби безпеки України в Івано-Франківській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "62ddb9c23ffc43d69ad85e0af04fe56d"
+ },
+ "UA-2026-11-24-016949-a": {
+  "tenderID": "UA-2026-11-24-016949-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Рівненській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "5be8a5b541434ba8860cd72e09d3d859"
+ },
+ "UA-2026-11-24-016667-a": {
+  "tenderID": "UA-2026-11-24-016667-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "1 ДЕРЖАВНИЙ ПОЖЕЖНО-РЯТУВАЛЬНИЙ ЗАГІН ГОЛОВНОГО УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ У ВІННИЦЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "ebb88b662a2246b6bde8a9e95198e76d"
+ },
+ "UA-2026-11-24-012649-a": {
+  "tenderID": "UA-2026-11-24-012649-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "5 ДЕРЖАВНИЙ ПОЖЕЖНО-РЯТУВАЛЬНИЙ ЗАГІН ГОЛОВНОГО УПРАВЛІННЯ ДЕРЖАВНОЇ СЛУЖБИ УКРАЇНИ З НАДЗВИЧАЙНИХ СИТУАЦІЙ У ХМЕЛЬНИЦЬКІЙ ОБЛАСТІ",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "2a4ca1a644554d83acff4d89146100b9"
+ },
+ "UA-2026-11-24-007922-a": {
+  "tenderID": "UA-2026-11-24-007922-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Служби безпеки України в Донецькій та Луганській областях",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "85ce4163d66244dfa24aa6face51bac7"
+ },
+ "UA-2026-11-24-006971-a": {
+  "tenderID": "UA-2026-11-24-006971-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "018d9f62c7134724a8fb47e03a0179e4"
+ },
+ "UA-2026-11-24-006522-a": {
+  "tenderID": "UA-2026-11-24-006522-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "271ff8ea80264414afd681e3162091ea"
+ },
+ "UA-2026-11-24-003578-a": {
+  "tenderID": "UA-2026-11-24-003578-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Хмельницькій області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "5965d27f091943baba3ce0c9f43e012d"
+ },
+ "UA-2026-11-24-003353-a": {
+  "tenderID": "UA-2026-11-24-003353-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Дніпропетровській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "19740485103f402e86bab73ca33b04fb"
+ },
+ "UA-2026-11-24-003311-a": {
+  "tenderID": "UA-2026-11-24-003311-a",
+  "found_by": [
+   "cpv"
+  ],
+  "buyer": "Головне управління Національної поліції в Миколаївській області",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "52066ec020d04495a7d6114dec9625fa"
+ },
+ "UA-2026-11-25-019348-a": {
+  "tenderID": "UA-2026-11-25-019348-a",
+  "found_by": [
+   "text:пальне"
+  ],
+  "buyer": "Військова Частина А5101",
+  "buyer_edrpou": null,
+  "kind": null,
+  "dateModified": null,
+  "id": "b354d7a4868944638c965445051253eb"
  }
 }
