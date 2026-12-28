@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T11:09:17+00:00",
+ "built": "2026-12-28T12:33:46+00:00",
  "date_from": "2025-01-01",
  "active_from": "2026-01-01",
  "large_contract_uah": 10000000,
@@ -15,15 +15,15 @@
   "special": "СБУ, УДО, Держспецзв'язку, Держспецтрансслужба",
   "defense_other": "Інші оборонні замовники (позначка kind = defense)"
  },
- "candidates": 5255,
- "tenders": 4900,
- "contracts": 4379,
+ "candidates": 5283,
+ "tenders": 4928,
+ "contracts": 4483,
  "rejected": {
   "замовник поза групами": 105,
   "немає позицій пального": 250
  },
  "search_log": {
-  "run": "2026-12-21T11:04:33+00:00",
+  "run": "2026-12-28T12:04:33+00:00",
   "windows": [
    {
     "query": "cpv",
@@ -196,23 +196,30 @@
    {
     "query": "cpv",
     "start": "2026-12-01",
-    "end": "2026-12-03",
-    "total": 910,
-    "fetched": 910
+    "end": "2026-12-02",
+    "total": 656,
+    "fetched": 656
    },
    {
     "query": "cpv",
-    "start": "2026-12-04",
-    "end": "2026-12-06",
-    "total": 322,
-    "fetched": 322
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "total": 539,
+    "fetched": 539
    },
    {
     "query": "cpv",
-    "start": "2026-12-07",
+    "start": "2026-12-05",
+    "end": "2026-12-07",
+    "total": 339,
+    "fetched": 339
+   },
+   {
+    "query": "cpv",
+    "start": "2026-12-08",
     "end": "2026-12-09",
-    "total": 959,
-    "fetched": 959
+    "total": 657,
+    "fetched": 657
    },
    {
     "query": "cpv",
@@ -224,41 +231,62 @@
    {
     "query": "cpv",
     "start": "2026-12-12",
+    "end": "2026-12-14",
+    "total": 335,
+    "fetched": 335
+   },
+   {
+    "query": "cpv",
+    "start": "2026-12-15",
     "end": "2026-12-16",
-    "total": 956,
-    "fetched": 956
+    "total": 621,
+    "fetched": 621
    },
    {
     "query": "cpv",
     "start": "2026-12-17",
+    "end": "2026-12-18",
+    "total": 472,
+    "fetched": 472
+   },
+   {
+    "query": "cpv",
+    "start": "2026-12-19",
     "end": "2026-12-21",
-    "total": 556,
-    "fetched": 556
+    "total": 225,
+    "fetched": 225
+   },
+   {
+    "query": "cpv",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "total": 400,
+    "fetched": 400
    },
    {
     "query": "text:пальне",
     "start": "2026-12-01",
-    "end": "2026-12-21",
-    "total": 77,
-    "fetched": 77
+    "end": "2026-12-28",
+    "total": 84,
+    "fetched": 84
    },
    {
     "query": "text:талони на пальне",
     "start": "2026-12-01",
-    "end": "2026-12-21",
-    "total": 35,
-    "fetched": 35
+    "end": "2026-12-28",
+    "total": 39,
+    "fetched": 39
    },
    {
     "query": "text:скретч-картки",
     "start": "2026-12-01",
-    "end": "2026-12-21",
-    "total": 21,
-    "fetched": 21
+    "end": "2026-12-28",
+    "total": 23,
+    "fetched": 23
    }
   ],
   "truncated": [],
-  "seen": 16291,
-  "kept": 1019
+  "seen": 16845,
+  "kept": 1044
  }
 }
